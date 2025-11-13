@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:stretchColumns="*"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a Flag"
+        android:textSize="22sp"
+        android:layout_marginBottom="20dp"
+        android:layout_gravity="center" />
+
+    <TableRow android:layout_marginBottom="10dp">
+
+        <ImageView
+            android:id="@+id/flag1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_01" />
+
+        <ImageView
+            android:id="@+id/flag2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_02" />
+
+        <ImageView
+            android:id="@+id/flag3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_03" />
+    </TableRow>
+
+    <TableRow android:layout_marginBottom="10dp">
+
+        <ImageView
+            android:id="@+id/flag4"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_04" />
+
+        <ImageView
+            android:id="@+id/flag5"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_05" />
+
+        <ImageView
+            android:id="@+id/flag6"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_06" />
+    </TableRow>
+
+    <TableRow>
+
+        <ImageView
+            android:id="@+id/flag7"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_07" />
+
+        <ImageView
+            android:id="@+id/flag8"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_08" />
+
+        <ImageView
+            android:id="@+id/flag9"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/flag_09" />
+    </TableRow>
+
+</TableLayout>
